@@ -1,2 +1,4 @@
 doctorId,name,specialization,experience,contact,consultationFee
-2001,dr. sameer,MD,5,9877485232,500.0
+2002,"""""""Dr. Mayank Garg""""""","""""""MBBS""""""",2,"""""""9877423126""""""",900.0
+2001,"""Dr. sameer""","""MD""",5,"""9877485232""",1000.0
+2003,"Dr. Kishan","Md",8,"9090909090",1200.0
