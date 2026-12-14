@@ -56,22 +56,22 @@ The project also demonstrates a producer/consumer thread for emergency cases, so
 - Export patients, doctors, appointments, emergencies and billing data to CSV reports.
 
 ---
-
 ## 3. Screenshots
 
-**Main menu**
-<img width="480" height="532" alt="image" src="https://github.com/user-attachments/assets/a414bdfb-5d55-411c-a462-8aaa53f9c74b" />
+<h3 align="center">Main Menu</h3>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a414bdfb-5d55-411c-a462-8aaa53f9c74b" alt="Main menu" width="650">
+</p>
 
-**Emergency management with consumer thread**
-<img width="387" height="322" alt="image" src="https://github.com/user-attachments/assets/732b7f1c-d260-4dd2-b95b-234f8a81d6a2" />
+<h3 align="center">Emergency Management</h3>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/db6aa511-de53-419f-a900-9df8435609d7" alt="Emergency case details" width="650">
+</p>
 
-
-
-**Billing**
-<img width="427" height="440" alt="image" src="https://github.com/user-attachments/assets/db6aa511-de53-419f-a900-9df8435609d7" />
-
-
----
+<h3 align="center">Billing Receipt</h3>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/db6aa511-de53-419f-a900-9df8435609d7" alt="Bill receipt" width="650">
+</p>
 
 ## 4. Technology Stack
 
