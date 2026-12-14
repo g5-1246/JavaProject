@@ -1,7 +1,6 @@
 # JavaProject
-<p align="center">
-  <img src="assets/banner.png" alt="CareX24 - Healthcare Management System" width="100%">
-</p>
+<img width="596" height="407" alt="image" src="https://github.com/user-attachments/assets/56d0c3b8-3d4b-450a-9aff-40ec90bbb8b2" />
+
 
 # CareX24 – Healthcare Management System
 
