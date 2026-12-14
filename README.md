@@ -63,7 +63,8 @@ The project also demonstrates a producer/consumer thread for emergency cases, so
 <img width="480" height="532" alt="image" src="https://github.com/user-attachments/assets/a414bdfb-5d55-411c-a462-8aaa53f9c74b" />
 
 **Emergency management with consumer thread**
-<img width="470" height="552" alt="image" src="https://github.com/user-attachments/assets/576143ee-6792-4028-ae96-a3fbf0e69ff1" />
+<img width="387" height="322" alt="image" src="https://github.com/user-attachments/assets/732b7f1c-d260-4dd2-b95b-234f8a81d6a2" />
+
 
 
 **Billing**
