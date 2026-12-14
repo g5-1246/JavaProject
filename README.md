@@ -1,13 +1,9 @@
-# JavaProject
-<img width="596" height="407" alt="image" src="https://github.com/user-attachments/assets/56d0c3b8-3d4b-450a-9aff-40ec90bbb8b2" />
-
-
 # CareX24 – Healthcare Management System
 
 ### A Java-Based Terminal Application for Patient, Doctor, Appointment, Emergency and Billing Management
 
 CareX24 is a console-based hospital management system designed to make the daily work of a small hospital or clinic easier, faster and more organised.
-
+<img width="380" height="310" alt="image" src="https://github.com/user-attachments/assets/d5702555-8d1d-443f-af77-2ca41922158a" />
 ---
 
 ## 1. About the Project
@@ -64,13 +60,15 @@ The project also demonstrates a producer/consumer thread for emergency cases, so
 ## 3. Screenshots
 
 **Main menu**
-<p align="center"><img src="assets/menu.png" alt="Main menu and patient management" width="85%"></p>
+<img width="480" height="532" alt="image" src="https://github.com/user-attachments/assets/a414bdfb-5d55-411c-a462-8aaa53f9c74b" />
 
 **Emergency management with consumer thread**
-<p align="center"><img src="assets/emergency.png" alt="Emergency management" width="85%"></p>
+<img width="470" height="552" alt="image" src="https://github.com/user-attachments/assets/576143ee-6792-4028-ae96-a3fbf0e69ff1" />
+
 
 **Billing**
-<p align="center"><img src="assets/billing.png" alt="Billing management" width="85%"></p>
+<img width="427" height="440" alt="image" src="https://github.com/user-attachments/assets/db6aa511-de53-419f-a900-9df8435609d7" />
+
 
 ---
 
@@ -86,16 +84,7 @@ The project also demonstrates a producer/consumer thread for emergency cases, so
 | VS Code | Development environment |
 
 ---
-
-## 5. Architecture
-
-<p align="center"><img src="assets/architecture.png" alt="CareX24 architecture" width="95%"></p>
-
-The project has three layers: the **CLI** layer reads input and prints output, the **Service** layer holds the business logic and database queries, and the **Storage** layer is MySQL plus CSV files.
-
----
-
-## 6. Project Structure
+## 5. Project Structure
 
 ```
 CareX24/
@@ -141,7 +130,7 @@ CareX24/
 
 ---
 
-## 7. Database Design
+## 6. Database Design
 
 CareX24 uses a MySQL database named `CareX24`.
 
@@ -157,7 +146,7 @@ Medical records are stored in `data/medical_records.csv`. Patient and doctor IDs
 
 ---
 
-## 8. Application Workflow
+## 7. Application Workflow
 
 1. Staff start CareX24 and the main menu appears.
 2. A patient is registered under **Patient Management**.
@@ -171,7 +160,7 @@ Medical records are stored in `data/medical_records.csv`. Patient and doctor IDs
 
 ---
 
-## 9. How to Run the Project
+## 8. How to Run the Project
 
 ### Prerequisites
 
@@ -232,7 +221,7 @@ The CareX24 terminal application will start and you can use the menus.
 
 ---
 
-## 10. Future Enhancements
+## 9. Future Enhancements
 
 - Login system with separate roles for admin, doctor and receptionist.
 - Graphical user interface using JavaFX or a web front-end.
@@ -244,7 +233,7 @@ The CareX24 terminal application will start and you can use the menus.
 
 ---
 
-## 11. Project Objective
+## 10. Project Objective
 
 CareX24 aims to make hospital administration simpler by keeping patient, doctor, appointment, emergency and billing information in one organised system.
 
